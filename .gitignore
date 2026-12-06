@@ -43,5 +43,10 @@ next-env.d.ts
 # cache
 /.cache/
 
-# private / interview notes
+# private / interview notes & local artifacts
 Questions/
+/mobile/
+/tmp/
+.impeccable/
+.gemini/
+.claude/

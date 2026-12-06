@@ -121,7 +121,7 @@ export function extractPreferredLanguages(query) {
         'python': ['python', 'py'],
         'javascript': ['javascript', 'js', 'node'],
         'java': ['java'],
-        'cpp': ['c++', 'cpp'],
+        'cpp': ['c\\+\\+', 'cpp'],
         'c': ['\\bc\\b'],  // Exact match for 'c'
         'typescript': ['typescript', 'ts'],
         'go': ['golang', '\\bgo\\b'],

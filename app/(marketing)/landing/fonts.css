@@ -1,0 +1,7 @@
+/* Marketing-scoped font stacks. Variables are provided by next/font
+   in app/(marketing)/layout.jsx and cascade to every landing component. */
+.asteroid-marketing {
+    --landing-font-serif: var(--landing-serif), "Instrument Serif", Georgia, serif;
+    --landing-font-sans: var(--landing-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+    --landing-font-mono: var(--landing-mono), ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
